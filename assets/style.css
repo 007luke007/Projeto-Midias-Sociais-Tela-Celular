@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+/* 1. Reset Global */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 2. Configuração da Tela Inteira */
+html, body {
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
+
+/* 3. Imagem de Fundo (Madeira) */
+body {
+    background-image: url('../imagens/fundo-madeira.jpg');
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* 4. Container Principal */
+main {
+    height: 100vh;
+    position: relative; 
+}
+
+/* 5. O Celular (Centralização Absoluta) */
+#telefone {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    height: 627px;
+    width: 311px;
+    background: url('../imagens/frame-iphone.png') no-repeat;
+}
+
+/* Configuração do Iframe (a tela do celular) */
+#tela {
+    position: relative; /* Permite mover ele levemente com top/left */
+    top: 80px;  /* Empurra para baixo para não ficar em cima da câmera do iPhone */
+    left: 22px; /* Empurra para a direita para centralizar na moldura */
+    
+    width: 267px;  /* Largura exata da área útil da tela na imagem do iPhone */
+    height: 471px; /* Altura exata da área útil */
+}
+
+/* Alinha todo o conteúdo da section à direita da tela */
+#redes-sociais {
+    text-align: right;
+}
+
+/* Estilo padrão dos botões (sem o mouse em cima) */
+#redes-sociais img {
+    width: 50px;
+    height: 50px;
+    margin: 10px; /* Espaço entre os botões */
+    border-radius: 50%; /* Transforma o quadrado em um CÍRCULO perfeito */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); /* Sombra suave */
+    box-sizing: border-box; /* Garante que a borda não aumente o tamanho do botão */
+    
+    /* Prepara a animação para ocorrer suavemente em 0.2 segundos */
+    transition: transform 0.2s, border 0.2s;
+}
+
+/* Efeito HOVER (Quando o mouse passa por cima) */
+#redes-sociais img:hover {
+    border: 2px solid rgba(255, 255, 255, 0.5); /* Borda branca semitransparente */
+    
+    /* Move o botão um pouquinho para cima e para a esquerda */
+    transform: translate(-3px, -3px);
+    
+    /* Aumenta a sombra para dar impressão de que o botão "levantou" do papel */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+}

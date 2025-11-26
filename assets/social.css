@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+/* Zera as margens para a imagem colar na tela */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Esconde a barra de rolagem (scroll) lateral */
+::-webkit-scrollbar {
+    width: 0px;
+    height: 0px;
+}
+
+/* Configuração da Imagem que simula o App */
+img {
+    width: 100vw; /* Ocupa 100% da largura da telinha */
+}
+
+/* Configuração do botão "ACESSE" lá embaixo */
+a {
+    display: block; /* Faz o link ocupar a linha inteira (caixa) */
+    background-color: darkred; /* Cor de fundo padrão (vermelho escuro) */
+    color: white; /* Cor do texto */
+    text-align: center; /* Texto no meio */
+    padding: 20px; /* Gordurinha interna para o botão ficar alto */
+    text-decoration: none; /* Tira o sublinhado do link */
+    font-weight: bolder; /* Texto em negrito */
+}
+
+/* Efeito Hover genérico para o botão */
+a:hover {
+    background-color: red; /* Fica vermelho vivo ao passar o mouse */
+}
